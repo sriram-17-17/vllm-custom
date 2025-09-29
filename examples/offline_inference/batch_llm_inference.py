@@ -43,7 +43,7 @@ print(f"Size of dataset: {size} prompts")
 
 # Configure vLLM engine.
 config = vLLMEngineProcessorConfig(
-    model_source="unsloth/Llama-3.1-8B-Instruct",
+    model_source="gpt2",
     engine_kwargs={
         "enable_chunked_prefill": True,
         "max_num_batched_tokens": 4096,

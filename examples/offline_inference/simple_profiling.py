@@ -11,7 +11,7 @@ os.environ["VLLM_TORCH_PROFILER_DIR"] = "./vllm_profile"
 
 # Sample prompts.
 prompts = [
-    "Hello, my name is",
+    "Hello, my name is"
     "The president of the United States is",
     "The capital of France is",
     "The future of AI is",
@@ -22,7 +22,7 @@ sampling_params = SamplingParams(temperature=0.8, top_p=0.95)
 
 def main():
     # Create an LLM.
-    llm = LLM(model="facebook/opt-125m", tensor_parallel_size=1)
+    llm = LLM(model="sshleifer/tiny-gpt2", tensor_parallel_size=1)
 
     llm.start_profile()
 
